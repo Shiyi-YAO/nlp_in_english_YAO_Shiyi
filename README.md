@@ -18,4 +18,5 @@ python -m pip install -r requirements.txt
 - I set up my local project repository and created a `.gitignore` file
 - I installed the required Python packages and saved them in `requirements.txt`.
 - I chose Mise Recipes because it includes ingredient lists and dish type labels.
-- 
+- I create a `load_corpus.py` to load the corpus and print the number of recipes, the total number of tokens, and the average recipe length.
+- I built a search baseline in `baseline_search.py` that ranks recipes by ingredient names and displays their ingredients and cooking steps.
