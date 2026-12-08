@@ -24,3 +24,5 @@ First try :
 ```
 python baseline_search.py "potatoes garlic rosemary" 
 ```
+- I tested the baseline with `potato`, `potatoes`, `eggplant`, and `aubergine` and saved the results in `notes/week_1.md`. One issue was that searching for `potato` returned three sweet potato recipes among the top five results.
+- I installed Ollama and tested the local `qwen2.5:1.5b` model from Python with `llm_check.py`. I also saved a question about the roasting time in *Classic Oven Roasted Potatoes* and the model's answer in `notes/week_1.md` to compare with the RAG answer in Week 5.
